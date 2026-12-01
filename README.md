@@ -4,16 +4,16 @@
 
 There are five popular approaches:
 
-1. Use [`chezmoi edit $FILE`][edit-command]. This will open the source file for
+1. Use `chezmoi edit $FILE`. This will open the source file for
    `$FILE` in your editor, including opening the template if the file is
    templated and transparently decrypting and re-encrypting it if it is
    encrypted. For extra ease, use `chezmoi edit --apply $FILE` to apply the
    changes when you quit your editor, and `chezmoi edit --watch $FILE` to apply
    the changes whenever you save the file.
 
-2. Use [`chezmoi cd`][cd-command] and edit the files in the source directory
-   directly. Run [`chezmoi diff`][diff-command] to see what changes would be
-   made, and [`chezmoi apply`][apply-command] to make the changes.
+2. Use `chezmoi cd` and edit the files in the source directory
+   directly. Run `chezmoi diff` to see what changes would be
+   made, and `chezmoi apply` to make the changes.
 
 3. If your editor supports opening directories, run `chezmoi edit` with no
    arguments to open the source directory.
