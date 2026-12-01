@@ -49,3 +49,12 @@ fi
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
 export PATH="$PATH:~/.local/bin"
+
+# Fcitx5 for WSLg
+if [[ -n ${WSL_DISTRO_NAME:-} ]]; then
+  export GTK_IM_MODULE=fcitx
+  export QT_IM_MODULE=fcitx
+  export XMODIFIERS=@im=fcitx
+  export DefaultIMModule=fcitx
+  (pgrep -x fcitx5 >/dev/null || fcitx5 -d --disable=wayland,waylandim >/dev/null 2>&1)
+fi
